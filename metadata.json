@@ -1,0 +1,6 @@
+{
+  "name": "Gesture Torch",
+  "description": "Lightweight Material Design 3 utility for controlling the flashlight with a chop-chop gesture and launching shortcuts with double-tap and triple-tap motions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

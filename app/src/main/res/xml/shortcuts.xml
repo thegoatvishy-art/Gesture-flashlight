@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="long_screenshot"
+        android:enabled="true"
+        android:icon="@drawable/ic_long_screenshot"
+        android:shortcutShortLabel="@string/shortcut_long_screenshot_short"
+        android:shortcutLongLabel="@string/action_long_screenshot">
+        <intent
+            android:action="com.example.action.SHORTCUT_LONG_SCREENSHOT"
+            android:targetPackage="com.aistudio.gesturetorch.qmvxrk"
+            android:targetClass="com.example.service.ShortcutTrampolineActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="take_screenshot"
+        android:enabled="true"
+        android:icon="@drawable/ic_screenshot"
+        android:shortcutShortLabel="@string/shortcut_screenshot_short"
+        android:shortcutLongLabel="@string/action_take_screenshot">
+        <intent
+            android:action="com.example.action.SHORTCUT_SCREENSHOT"
+            android:targetPackage="com.aistudio.gesturetorch.qmvxrk"
+            android:targetClass="com.example.service.ShortcutTrampolineActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="toggle_flashlight"
+        android:enabled="true"
+        android:icon="@drawable/ic_flashlight_on"
+        android:shortcutShortLabel="@string/shortcut_torch_short"
+        android:shortcutLongLabel="@string/action_toggle_flashlight">
+        <intent
+            android:action="com.example.action.SHORTCUT_TOGGLE_TORCH"
+            android:targetPackage="com.aistudio.gesturetorch.qmvxrk"
+            android:targetClass="com.example.service.ShortcutTrampolineActivity" />
+    </shortcut>
+</shortcuts>

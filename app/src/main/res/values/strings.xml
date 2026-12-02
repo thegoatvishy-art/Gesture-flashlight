@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Gesture Torch</string>
+    <string name="accessibility_service_label">Gesture Torch Quick Actions</string>
+    <string name="accessibility_service_description">Used only when triggered by your configured gesture to take screenshots, capture scrolling screenshots, expand Quick Settings, or launch a shortcut.</string>
+
+    <!-- Main Screen -->
+    <string name="chop_flashlight_title">Chop-Chop Flashlight</string>
+    <string name="status_active">Listening</string>
+    <string name="status_torch_on">Flashlight on</string>
+    <string name="status_paused">Off</string>
+    <string name="status_no_flash">No flash available</string>
+    <string name="status_camera_busy">Camera in use</string>
+    <string name="status_no_sensor">Accelerometer unavailable</string>
+
+    <string name="double_tap_title">Double Tap</string>
+    <string name="triple_tap_title">Triple Tap</string>
+    <string name="sensitivity_title">Sensor Sensitivity</string>
+    <string name="sensitivity_very_low">Very Low</string>
+    <string name="sensitivity_low">Low</string>
+    <string name="sensitivity_medium">Medium</string>
+    <string name="sensitivity_high">High</string>
+    <string name="sensitivity_very_high">Very High</string>
+
+    <!-- Actions -->
+    <string name="action_none">None</string>
+    <string name="action_toggle_flashlight">Toggle Flashlight</string>
+    <string name="action_take_screenshot">Take Screenshot</string>
+    <string name="action_long_screenshot">Long Screenshot</string>
+    <string name="action_quick_settings">Open Quick Settings</string>
+    <string name="action_system_settings">Open System Settings</string>
+    <string name="action_launch_app">Launch App</string>
+    <string name="action_launch_activity">Launch App Activity</string>
+    <string name="action_device_control">Device Control</string>
+    <string name="action_system_intent">System Intent</string>
+    <string name="action_app_shortcut">App Shortcut</string>
+
+    <!-- Phone Launcher Shortcuts -->
+    <string name="shortcut_long_screenshot_short">Long Shot</string>
+    <string name="shortcut_screenshot_short">Screenshot</string>
+    <string name="shortcut_torch_short">Flashlight</string>
+    <string name="pin_long_screenshot_title">Pin Long Screenshot to Home</string>
+    <string name="pin_long_screenshot_subtitle">Add a direct phone shortcut on your home screen</string>
+    <string name="pin_shortcut_unsupported">Home screen pinning is not supported by your launcher</string>
+
+    <!-- Device Controls -->
+    <string name="control_toggle_dnd">Toggle Do Not Disturb</string>
+    <string name="control_toggle_ringer">Toggle Ringer / Vibrate</string>
+    <string name="control_toggle_auto_rotate">Toggle Auto-Rotate</string>
+
+    <!-- System Intents -->
+    <string name="intent_camera">Camera</string>
+    <string name="intent_dialer">Phone Dialer</string>
+    <string name="intent_alarms">Alarms</string>
+    <string name="intent_internet_panel">Internet Panel</string>
+    <string name="intent_volume_panel">Volume Panel</string>
+    <string name="intent_bluetooth">Bluetooth Settings</string>
+    <string name="intent_battery">Battery Settings</string>
+
+    <!-- Deep App Shortcuts -->
+    <string name="shortcut_new_timer">New Timer</string>
+    <string name="shortcut_new_alarm">New Alarm</string>
+    <string name="shortcut_voice_command">Voice Assistant</string>
+
+    <!-- Configuration & Pickers -->
+    <string name="search_apps_hint">Search apps</string>
+    <string name="select_app_title">Select App</string>
+    <string name="select_activity_title">Select Activity</string>
+    <string name="select_shortcut_title">Select App Shortcut</string>
+    <string name="no_apps_found">No launchable apps found</string>
+    <string name="no_activities_found">No exported activities available</string>
+    <string name="no_shortcuts_found">No app shortcuts available</string>
+    <string name="note_quick_settings_accessibility">Enable Accessibility service in Settings for direct Quick Settings expansion.</string>
+    <string name="note_screenshot_accessibility">Enable Accessibility service in Settings to capture screenshots.</string>
+    <string name="note_long_screenshot_accessibility">Enable Accessibility service in Settings to scroll and stitch long screenshots.</string>
+    <string name="note_dnd_permission">Requires Do Not Disturb access.</string>
+    <string name="note_write_settings_permission">Requires Modify System Settings access.</string>
+    <string name="note_protected_sensors">Wi-Fi, Bluetooth, and NFC cannot be toggled directly by apps on Android 10+; use System Intents to open their panels.</string>
+    <string name="pick_from_app_shortcuts">Create shortcut from installed app</string>
+    <string name="builtin_system_shortcuts">Quick system shortcuts</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_gesture_detection">Gesture Detection</string>
+    <string name="settings_service_section">Background Service</string>
+    <string name="settings_service_running">Running</string>
+    <string name="settings_service_stopped">Stopped</string>
+    <string name="settings_hardware_summary">Hardware</string>
+    <string name="settings_battery_optimization">Battery Optimization</string>
+    <string name="settings_battery_unrestricted">Unrestricted</string>
+    <string name="settings_battery_optimized">Optimized (tap to adjust)</string>
+    <string name="settings_permissions_section">Permissions</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_accessibility">Accessibility Service</string>
+    <string name="perm_dnd">Do Not Disturb Access</string>
+    <string name="perm_write_settings">Modify System Settings</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_required">Required</string>
+    <string name="perm_optional_off">Not enabled</string>
+    <string name="perm_grant_action">Allow</string>
+    <string name="settings_created_by">Created by Vikas Meena</string>
+
+    <!-- Foreground Service & Screenshot Notifications -->
+    <string name="notification_channel_name">Gesture Detection</string>
+    <string name="notification_channel_desc">Keeps motion gesture detection active in the background.</string>
+    <string name="notification_title_active">Gesture Torch active</string>
+    <string name="notification_text_listening">Hold upright and chop twice for flashlight</string>
+    <string name="notification_text_torch_on">Flashlight is on</string>
+    <string name="notification_action_torch_off">Turn Off</string>
+    <string name="notification_action_stop">Pause</string>
+    <string name="notification_action_channel_launch">Shortcut Launch</string>
+    <string name="notification_tap_to_open">Tap to open %1$s</string>
+    <string name="notification_long_screenshot_saved_title">Long screenshot saved</string>
+    <string name="notification_long_screenshot_saved_text">Tap to view in Gallery</string>
+    <string name="toast_long_screenshot_started">Capturing long screenshot…</string>
+    <string name="toast_long_screenshot_failed">Could not capture long screenshot</string>
+    <string name="toast_enable_accessibility">Enable Gesture Torch in Accessibility Settings</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_settings">Settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_toggle_flashlight">Toggle flashlight</string>
+    <string name="cd_double_tap">Double tap shortcut</string>
+    <string name="cd_triple_tap">Triple tap shortcut</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_selected">Selected</string>
+    <string name="cd_chevron">Configure</string>
+</resources>
