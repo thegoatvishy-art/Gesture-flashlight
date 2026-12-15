@@ -1,0 +1,49 @@
+name: Cleanup Actions Artifacts
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_delete_all_artifacts:
+        description: "Confirm deletion of ALL GitHub Actions artifacts in this repository"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup:
+    name: Delete repository artifacts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete all Actions artifacts
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const confirmed = core.getBooleanInput('confirm_delete_all_artifacts');
+            if (!confirmed) {
+              core.setFailed('Safety check: set confirm_delete_all_artifacts to true to proceed.');
+              return;
+            }
+
+            const { owner, repo } = context.repo;
+            const artifacts = await github.paginate(
+              github.rest.actions.listArtifactsForRepo,
+              { owner, repo, per_page: 100 }
+            );
+
+            core.info(`Found ${artifacts.length} artifact(s) in ${owner}/${repo}.`);
+
+            let deleted = 0;
+            for (const artifact of artifacts) {
+              await github.rest.actions.deleteArtifact({
+                owner,
+                repo,
+                artifact_id: artifact.id
+              });
+              deleted += 1;
+              core.info(`Deleted: ${artifact.name} (ID: ${artifact.id})`);
+            }
+
+            core.info(`Cleanup complete. Deleted ${deleted} artifact(s).`);
