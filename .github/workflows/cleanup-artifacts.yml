@@ -21,7 +21,9 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const confirmed = core.getBooleanInput('confirm_delete_all_artifacts');
+            // workflow_dispatch inputs are available on the event payload,
+            // not as github-script action inputs.
+            const confirmed = context.payload.inputs?.confirm_delete_all_artifacts === 'true';
             if (!confirmed) {
               core.setFailed('Safety check: set confirm_delete_all_artifacts to true to proceed.');
               return;
